@@ -1,0 +1,16 @@
+# Backend
+/backend/target/
+*.db
+
+# Frontend
+/frontend/node_modules/
+/frontend/build/
+/frontend/.svelte-kit/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
